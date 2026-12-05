@@ -1,6 +1,6 @@
 # Q1 - Conway's Game of Life
 
-**Name:** Khadija Abdul Amin
+**Name:** Khadija Abdul hameed
 **Roll Number:** 26-0027
 **Class:** VI-1-A
 
