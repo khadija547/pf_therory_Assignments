@@ -15,5 +15,5 @@ This program prints a specified star pattern using nested loops. The pattern is 
 ![Pseudocode 2](q5%20psedocode%202.jpg)
 
 ## Output
-![Output](question%205%20output%201.PNG)
+![Output](question%205%20output%201%5D.PNG)
 ![Output](question%205%20ouput%202.PNG)
