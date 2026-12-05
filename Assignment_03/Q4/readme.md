@@ -15,4 +15,4 @@ This program prints a pentagon pattern for odd values of N. The side length, cen
 
 ## Output
 ![Output](question%204%20ouput%201.PNG)
-![Output](question%204%20ouput%202.PNG)
+![Output](question%204%20output%202.PNG)
