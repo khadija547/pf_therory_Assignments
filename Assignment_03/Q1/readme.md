@@ -2,7 +2,7 @@
 
 **Name:** Khadija Abdul hameed
 **Roll Number:** 26-0027
-**Class:** VI-1-A
+**Class:** BAI-1A
 
 ## Description
 This program simulates Conway's Game of Life using dynamically allocated 2D arrays. The grid is read from an input file, and each cell's next state is determined by counting its live neighbours according to the standard Game of Life rules.
