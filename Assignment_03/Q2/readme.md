@@ -15,3 +15,4 @@ This program performs a 3D Fast Fourier Transform on an N x N x N volume. The tr
 
 ## Output
 ![Output](q2%20output%201.PNG)
+![Output](q2%20output2%201.PNG)
